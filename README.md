@@ -1,9 +1,10 @@
 # Tech Lead AI
 
-Mentors junior developers by reviewing their GitHub pull requests with an AI
-model, posting the reviews as PR comments, and tracking each junior's progress on
-dashboards. See [DESIGN.md](DESIGN.md) for the full design and [MVP.md](MVP.md)
-for the build plan.
+**An AI mentor for junior developers.** It reviews their GitHub pull requests, posts mentoring-style feedback as PR comments, and tracks each developer's progress on a dashboard.
+
+🏆 2nd place, Colman Dev Club competition (2026) · Built with TypeScript, Next.js and PostgreSQL
+
+See [DESIGN.md](DESIGN.md) for the full design and [MVP.md](MVP.md) for the build plan.
 
 ## Run the demo locally
 
